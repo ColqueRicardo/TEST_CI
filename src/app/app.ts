@@ -9,4 +9,10 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('TEST_CI');
+
+  testCIRandom():boolean{
+
+    return true;
+  }
+
 }

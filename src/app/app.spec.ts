@@ -20,4 +20,17 @@ describe('App', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('h1')?.textContent).toContain('Hello, TEST_CI');
   });
+
+  it('should sometimes return true and sometimes false', () => {
+    const fixture = TestBed.createComponent(App);
+    const app = fixture.componentInstance;
+
+    const value = Math.floor(Math.random() * 101);
+    console.log("value",value)
+    // const result = app.testCIRandom();
+    expect(value>50).toBe(true);
+  });
+
+
 });
+ 
